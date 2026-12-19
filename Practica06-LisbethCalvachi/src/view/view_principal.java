@@ -14,6 +14,7 @@ import java.awt.event.ActionListener;
 import java.awt.event.ActionEvent;
 import java.awt.SystemColor;
 import java.awt.Color;
+import java.awt.Font;
 
 public class view_principal extends JFrame {
 	private static final long serialVersionUID = 1L;
@@ -59,6 +60,7 @@ public class view_principal extends JFrame {
 
 		txt_resultado = new JTextArea();
 		txt_resultado.setEditable(false);
+		txt_resultado.setFont(new Font("Monospaced", Font.PLAIN, 12));
 		scrollPane.setViewportView(txt_resultado);
 
 		new logic_view_principal(this);
